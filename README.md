@@ -1,12 +1,12 @@
 # paperbot (nakli trading, asli paisa nahi)
 
-Update: 24 Dec 06:31 IST | CoinDCX BTC bhav: Rs 4,649,769
+Update: 24 Dec 06:35 IST | CoinDCX BTC bhav: Rs 4,646,470
 
 | | Bot A (3% stop) | Bot B (MA250 signal) |
 |---|---|---|
 | Shuruaat | Rs 1,000 | Rs 1,000 |
-| Abhi ka mulya (bechne par) | Rs 670 | Rs 1,000 |
-| Fayda/Nuksan | -33.0% | +0.0% |
+| Abhi ka mulya (bechne par) | Rs 669 | Rs 1,000 |
+| Fayda/Nuksan | -33.1% | +0.0% |
 | Band trade | 10 | 0 |
 | Jeete / Hare | 2 / 8 | 0 / 0 |
 | Band trade ka total pnl | -312 | +0 |
