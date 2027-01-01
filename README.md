@@ -1,6 +1,6 @@
 # paperbot (nakli trading, asli paisa nahi)
 
-Update: 01 Jan 12:40 IST | CoinDCX BTC bhav: Rs 4,851,664
+Update: 01 Jan 12:45 IST | CoinDCX BTC bhav: Rs 4,853,370
 
 | | Bot A (3% stop) | Bot B (MA250 signal) |
 |---|---|---|
@@ -12,6 +12,6 @@ Update: 01 Jan 12:40 IST | CoinDCX BTC bhav: Rs 4,851,664
 | Band trade ka total pnl | -390 | +0 |
 | Sthiti | BTC me (trade khula) | Nakad me |
 
-Bot B ka signal: **NAKAD me raho** | MA250: Rs 6,585,299 | Kharid-rekha: Rs 6,914,564
+Bot B ka signal: **NAKAD me raho** | MA250: Rs 6,574,565 | Kharid-rekha: Rs 6,903,293
 
 Mulya = abhi bechne par fees, TDS aur slippage kaatkar. 30% income tax shamil nahi.
