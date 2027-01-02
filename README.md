@@ -1,6 +1,6 @@
 # paperbot (nakli trading, asli paisa nahi)
 
-Update: 02 Jan 13:05 IST | CoinDCX BTC bhav: Rs 4,632,865
+Update: 02 Jan 13:10 IST | CoinDCX BTC bhav: Rs 4,629,863
 
 | | Bot A (3% stop) | Bot B (MA250 signal) |
 |---|---|---|
